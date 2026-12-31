@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+if [[ -n $1 ]] then
+    name=$1
+else
+    read -p "Enter Your Name: " name
+fi
+#name=$1  Giving Input from the terminal itself (example: ./input vivek)
+echo "Hello $name"

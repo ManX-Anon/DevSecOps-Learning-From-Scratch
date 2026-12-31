@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+
+a=2
+b=2
+
+if [[ $a == $b ]]; then
+    echo "a and b are same"
+fi
+
+c=2
+d=3
+if [[ $c != $d ]]; then
+    echo "c and d are NOT same"
+fi
+
+if [[ -f file.txt ]]; then
+    echo "file.txt exists and is a file."
+fi
+
+# While Loop
+while [[ -f file.txt ]]; do
+    echo "file.txt exists and is a file."
+    sleep 1
+done
+
+echo "File is Gone"
+
+# Opposite Of While
+until [[ -f file.txt ]]; do
+    echo "file.txt does not exist."
+    sleep 1
+    touch file.txt
+done
+echo "File exists."

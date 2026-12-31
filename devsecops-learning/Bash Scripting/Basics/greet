@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+name="Vivek Kumar"
+echo "Hello There, This is $name, Welcome to bash scripting."
+
